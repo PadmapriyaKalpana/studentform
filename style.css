@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Noto Serif", serif;
+}
+body{
+    background-color: rgb(205, 228, 236);
+}
+h1{
+    text-decoration: underline;
+    text-align: center;
+    padding: 20px;
+}
+form{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.tabletwo{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+}
+table{
+    padding: 5px;
+    background-color: white;
+}
+td{
+    padding: 2px;
+}
+#submitbtn{
+    background-color: lightseagreen;
+    width: 100%;
+    cursor: pointer;
+}
+#delbtn{
+    background-color: red;
+    padding: 2px;
+}

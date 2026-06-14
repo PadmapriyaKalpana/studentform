@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="root">
+        <div class="tableone">
+        <h1>STUDENT FORM</h1>
+        <form>
+        <table border="3">
+            <tr>
+                <th>Name</th>
+                <td><input type="text" id="name" required minlength="3"></td>
+            </tr>
+            <tr>
+                <th>Age</th>
+                <td><input type="number" id="age" min="18" required></td>
+            </tr>
+            <tr>
+                <th>Gender</th>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female" required>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+             <tr>
+                <th>Course</th>
+                <td>
+                    <select id="course" required>
+                        <option value="" disabled selected>select</option>
+                        <option value="1">Javascript</option>
+                        <option value="2">Python</option>
+                        <option value="3">java</option>
+                        <option value="4">Html</option>
+                    </select>
+                </td>
+            </tr>
+             <tr>
+                <th>Email</th>
+                <td><input type="email" id="email" required></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button type="submit" onclick="add(event)" id="submitbtn">Save</button></td>
+            </tr>
+        </table>
+        </form>
+        </div>
+        <br>
+        <div class="tabletwo">
+            <table border="1" id="list-container">
+            <tr>
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>COURSE</th>
+                <th>GENDER</th>
+                <th>EMAIL</th>
+                <th>ACTION</th>
+            </tr>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
